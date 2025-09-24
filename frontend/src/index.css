@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* EduTech Platform Design System - Modern E-learning Interface */
+
+@layer base {
+  :root {
+    /* EduTech Modern Color Palette */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary: Vibrant Purple for CTAs and key elements */
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 262 83% 48%;
+
+    /* Secondary: Modern Blue for secondary actions */
+    --secondary: 213 94% 68%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted: Subtle grays for less important content */
+    --muted: 240 5% 26%;
+    --muted-foreground: 240 5% 64.9%;
+
+    /* Accent: Bright Cyan for highlights and success states */
+    --accent: 180 100% 70%;
+    --accent-foreground: 240 10% 3.9%;
+
+    /* Destructive: Modern red for errors */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders and inputs */
+    --border: 240 5% 26%;
+    --input: 240 5% 26%;
+    --ring: 262 83% 58%;
+
+    /* Custom EduTech gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%), hsl(213 94% 68%));
+    --gradient-secondary: linear-gradient(135deg, hsl(213 94% 68%), hsl(180 100% 70%));
+    --gradient-hero: linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(213 94% 68%) 50%, hsl(180 100% 70%) 100%);
+    
+    /* Shadows and effects */
+    --shadow-glow: 0 0 50px hsl(262 83% 58% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(262 83% 58% / 0.2);
+    
+    --radius: 1rem;
+
+  }
+
+  /* Smooth animations and transitions */
+  * {
+    @apply border-border transition-colors duration-200;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/50 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary;
+  }
+}
